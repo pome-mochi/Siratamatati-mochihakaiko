@@ -1,0 +1,19 @@
+{
+  "name": "Connect Puzzle",
+  "short_name": "Connect",
+  "description": "A cyberpunk graph puzzle playable offline after the first load.",
+  "start_url": "./Connect_Puzzle_Todai98Q6_fixed_v3.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#03050a",
+  "theme_color": "#03050a",
+  "icons": [
+    {
+      "src": "./app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
